@@ -27,6 +27,7 @@ print(f"d: {d}")
 ```
 
 ## Output
-<img width="821" height="197" alt="image" src="https://github.com/user-attachments/assets/adb26477-908d-4027-8e9a-d296bab1dcc1" />
+<img width="1112" height="283" alt="image" src="https://github.com/user-attachments/assets/55857a2d-f8ad-4181-b55c-78184faeeab6" />
 
 ## Result
+Thus, to write a python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False is compiled and the output is verified successfully.
